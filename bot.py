@@ -171,8 +171,8 @@ TRIVIA_QUESTIONS = {
     ]
 }
 
-SUPABASE_URL = "https://uiegnefqiehwaxyqasoc.supabase.co"
-SUPABASE_KEY = "sb_publishable_XFpC_FloWqCOxpyq8tElug_vP3AxryG" 
+SUPABASE_URL = ""
+SUPABASE_KEY = "" 
 TOKEN = "Token"
 YOUR_OWNER_ID = 1161703655066574959 
 
